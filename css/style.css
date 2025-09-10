@@ -39,6 +39,15 @@ footer{
     border-radius: 20px;
     line-height: 22px;
 }
+.txcm{
+    color: rgba(0, 0, 0, 0.627);
+}
+.tel{
+    font-size: 20px;
+}
+.tel2{
+    font-size: 18px;
+}
 .s3main div{
     background-color: white;
     border: 10px solid #ffffff;
@@ -71,7 +80,12 @@ footer{
 }
 .botao{
     font-size: 20px;
-    background-color: #7C692F;
+    background-color: #e5d29ac0;
+    padding: 7px 12px;
+    border: 2px solid #e5d29ac0;
+    border-radius: 15px;
+    padding-top: 10px;
+    
 }
 .botao2{
     font-size: 20px;
@@ -454,6 +468,7 @@ footer{
 }
 .tx1serv{
     color: #7c692f9a;
+    font-size: 18px;
 }
 .dvtx{
     background-color: white;
@@ -463,7 +478,7 @@ footer{
 .tx2serv{
     color: rgba(21, 21, 21, 0.601);
     font-family: 'Times New Roman', Times, serif;
-    font-size: 22px;
+    font-size: 18px;
 }
 .tx3serv{
     font-size: 30px;
@@ -471,8 +486,10 @@ footer{
 
 }
 .dv2serv h3{
-    margin-left: 300px;
-    
+    margin-left: 300px;    
+}
+.dv3serv h3{
+    margin-left: 200px;    
 }
 .s1serv{
     padding-bottom: 20px;
